@@ -1,0 +1,28 @@
+# Md. Al-Amin (Alamin Karno)
+
+> Flutter and mobile app developer in Dhaka, Bangladesh. Creator of the crisp_chat Flutter plugin, co-founder of Bigaraw, and Software Engineer L-II at Vivasoft Limited.
+
+Md. Al-Amin is known online as Alamin Karno. Building mobile apps professionally since 2022.
+
+## Work
+
+- [crisp_chat](https://pub.dev/packages/crisp_chat): open-source Flutter plugin for Crisp live chat on Android, iOS, Web, macOS, Windows and Linux
+- [FluttX Reader](https://play.google.com/store/apps/details?id=com.fluttx.reader): offline ebook reader for Android, main developer
+- [Rokomari](https://play.google.com/store/apps/details?id=com.rokomari): Bangladeshi online store app, April 2022 to November 2024
+- [Findit](https://play.google.com/store/apps/details?id=com.findit.id): Indonesian marketplace app, at Vivasoft
+- [Probash Sathi](https://play.google.com/store/apps/details?id=com.probash.sathi): health support app for Bangladeshis in the Middle East
+- [Bigaraw](https://bigaraw.com/): IT and digital marketing company in Dhaka, co-founder leading mobile and back end engineering
+
+## Profiles
+
+- [Portfolio](https://alamin-karno.github.io/)
+- [GitHub](https://github.com/alamin-karno)
+- [LinkedIn](https://www.linkedin.com/in/alaminkarno/)
+- [YouTube](https://www.youtube.com/@AlaminKarno)
+- [Facebook](https://www.facebook.com/alamin.karno)
+- [Medium](https://medium.com/@alaminkarno)
+- [DEV](https://dev.to/alaminkarno)
+
+## Contact
+
+- Email: alamin.karno@outlook.com
