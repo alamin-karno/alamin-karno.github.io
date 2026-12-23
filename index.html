@@ -425,10 +425,24 @@
 </footer>
 <script>
 (function(){
+ if(!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion:reduce)').matches)return;
  var chat=document.querySelector('.chat');
- if(!chat||!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion:reduce)').matches)return;
  chat.classList.add('wait');
- new IntersectionObserver(function(e,o){if(e[0].isIntersecting){chat.classList.replace('wait','play');o.disconnect()}},{threshold:.4}).observe(chat);
+ new IntersectionObserver(function(e,o){if(e.some(function(x){return x.isIntersecting})){chat.classList.replace('wait','play');o.disconnect()}},{threshold:.4}).observe(chat);
+
+ var seen=new IntersectionObserver(function(entries){
+  entries.forEach(function(e){
+   if(!e.isIntersecting&&e.boundingClientRect.top>0)return;
+   seen.unobserve(e.target);
+   e.target.classList.add('shown');
+   e.target.classList.remove('reveal');
+  });
+ },{rootMargin:'0px 0px -6% 0px'});
+ document.querySelectorAll('.numbers li,section h2,.app,.demo>*,.sites>li,.writing li,.jobs>li,.teach .split>*,.facts div').forEach(function(el){
+  if(el.getBoundingClientRect().top<innerHeight)return;
+  el.classList.add('reveal');
+  seen.observe(el);
+ });
 })();
 </script>
 </body>
