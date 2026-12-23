@@ -67,7 +67,6 @@
       "url": "https://alamin-karno.github.io/",
       "image": { "@id": "https://alamin-karno.github.io/#photo" },
       "jobTitle": ["Software Engineer L-II", "Co-founder"],
-      "email": "mailto:alamin.karno@outlook.com",
       "description": "Flutter and mobile app developer in Dhaka, Bangladesh. Creator of the crisp_chat Flutter plugin, co-founder of Bigaraw and Software Engineer L-II at Vivasoft Limited.",
       "address": { "@type": "PostalAddress", "addressLocality": "Dhaka", "addressCountry": "BD" },
       "worksFor": [
@@ -145,8 +144,7 @@
    <h1>Md. Al-Amin <span>Alamin Karno, Flutter developer in Dhaka, Bangladesh</span></h1>
    <p>I build mobile apps with Flutter. I created crisp_chat, a live chat plugin for six platforms. I’m a Software Engineer L-II at Vivasoft and a co-founder of Bigaraw.</p>
    <div class="go">
-    <a class="btn" href="mailto:alamin.karno@outlook.com?subject=App%20project">Email me about your project</a>
-    <a href="https://www.linkedin.com/in/alaminkarno/">LinkedIn</a>
+    <a class="btn" href="https://www.linkedin.com/in/alaminkarno/">Message me on LinkedIn</a>
     <a href="https://github.com/alamin-karno">GitHub</a>
    </div>
   </div>
@@ -283,20 +281,40 @@
 
 <section class="plugin" id="crisp-chat">
  <div class="wrap">
-  <h2>crisp_chat, my open-source Flutter plugin</h2>
-  <p class="lead">It adds Crisp customer support chat to Flutter apps on Android, iOS, Web, macOS, Windows and Linux. It gets more than 12,000 downloads a month on pub.dev.</p>
-  <div class="split">
-<pre><code>final config = CrispConfig(
-  websiteID: 'YOUR_WEBSITE_ID',
+  <div class="demo">
+   <div>
+    <h2>crisp_chat, my open-source Flutter plugin</h2>
+    <p class="lead">It adds Crisp customer support chat to Flutter apps on Android, iOS, Web, macOS, Windows and Linux. It gets more than 12,000 downloads a month on pub.dev.</p>
+    <ul class="platforms" aria-label="Supported platforms">
+     <li>Android</li><li>iOS</li><li>Web</li><li>macOS</li><li>Windows</li><li>Linux</li>
+    </ul>
+    <div class="editor">
+     <p>main.dart</p>
+<pre><code><i class="k">final</i> config = <i class="t">CrispConfig</i>(
+  websiteID: <i class="s">'YOUR_WEBSITE_ID'</i>,
 );
 
-await FlutterCrispChat
-    .openCrispChat(config: config);</code></pre>
-   <div>
+<i class="k">await</i> <i class="t">FlutterCrispChat</i>
+    .<i class="f">openCrispChat</i>(config: config);</code></pre>
+    </div>
     <p>I started it in 2022, when Rokomari needed support chat and Crisp had no official Flutter plugin. Crisp later <a href="https://alaminkarno.medium.com/from-a-simple-flutter-task-to-my-first-open-source-sponsorship-my-crisp-chat-journey-f2c6049e4e36">sponsored my work on it</a>.</p>
     <p>Rokomari.com and L’Algo de Paulo use it. It also handles user sessions, the helpdesk and bot scenarios, with push notifications on Android and iOS.</p>
     <p><a href="https://pub.dev/packages/crisp_chat">Get it on pub.dev</a>, read the <a href="https://alamin-karno.github.io/flutter-crisp-chat/">documentation</a> or see the <a href="https://github.com/alamin-karno/flutter-crisp-chat">code on GitHub</a>.</p>
    </div>
+   <figure>
+    <div class="chat" role="img" aria-label="Example support chat: a customer asks where their order is, and the support team replies that it is out for delivery.">
+     <div class="chat-top"><b>Support</b><span>Online now</span></div>
+     <div class="chat-body">
+      <p class="in">Hi! How can we help?</p>
+      <p class="out">Where is my order?</p>
+      <p class="in">Let me check that for you.</p>
+      <p class="in">It’s out for delivery and should reach you today.</p>
+      <p class="out">Great, thank you!</p>
+     </div>
+     <div class="chat-input">Write a message</div>
+    </div>
+    <figcaption>An example of a support chat inside an app</figcaption>
+   </figure>
   </div>
  </div>
 </section>
@@ -392,8 +410,8 @@ await FlutterCrispChat
 <footer class="end" id="contact">
  <section class="wrap">
   <h2>Have an app to build or fix?</h2>
-  <p>I can build a new Flutter app, fix or upgrade one you already have, or connect it to services such as live chat, video calls and push notifications. Tell me what you need, who it’s for and when you need it.</p>
-  <div class="go"><a class="btn" href="mailto:alamin.karno@outlook.com?subject=App%20project">Email alamin.karno@outlook.com</a></div>
+  <p>I can build a new Flutter app, fix or upgrade one you already have, or connect it to services such as live chat, video calls and push notifications. Connect with me on LinkedIn and send a message with what you need, who it’s for and when you need it.</p>
+  <div class="go"><a class="btn" href="https://www.linkedin.com/in/alaminkarno/">Connect on LinkedIn</a></div>
   <ul class="links">
    <li><a rel="me" href="https://www.linkedin.com/in/alaminkarno/">LinkedIn</a></li>
    <li><a rel="me" href="https://github.com/alamin-karno">GitHub</a></li>
@@ -405,5 +423,13 @@ await FlutterCrispChat
   </ul>
  </section>
 </footer>
+<script>
+(function(){
+ var chat=document.querySelector('.chat');
+ if(!chat||!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+ chat.classList.add('wait');
+ new IntersectionObserver(function(e,o){if(e[0].isIntersecting){chat.classList.replace('wait','play');o.disconnect()}},{threshold:.4}).observe(chat);
+})();
+</script>
 </body>
 </html>
