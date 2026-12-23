@@ -10,6 +10,10 @@ Md. Al-Amin is known online as Alamin Karno. Building mobile apps professionally
 - [FluttX Reader](https://play.google.com/store/apps/details?id=com.fluttx.reader): offline ebook reader for Android, main developer
 - [Rokomari](https://play.google.com/store/apps/details?id=com.rokomari): Bangladeshi online store app, April 2022 to November 2024
 - [Findit](https://play.google.com/store/apps/details?id=com.findit.id): Indonesian marketplace app, at Vivasoft
+- [T2C Driver](https://play.google.com/store/apps/details?id=com.taxi2cardiff.taxi2cardiff): taxi driver app for Cardiff, UK, previously Taxi2Cardiff, main developer
+- [PiHR](https://play.google.com/store/apps/details?id=com.vivacomsolutions.pihr.client): HR and payroll app, at Vivasoft
+- [PiTracker](https://play.google.com/store/apps/details?id=com.vivasoft.pitracker): Android background location service used with PiHR, at Vivasoft
+- [Autonemo](https://play.google.com/store/apps/details?id=com.autonemovtsgpswox.track): GPS vehicle tracking app, at Vivasoft
 - [Probash Sathi](https://play.google.com/store/apps/details?id=com.probash.sathi): health support app for Bangladeshis in the Middle East
 - [Bigaraw](https://bigaraw.com/): IT and digital marketing company in Dhaka, co-founder leading mobile and back end engineering
 
